@@ -30,14 +30,14 @@ Image Handling: Python Image/File APIs
 
 API Integration: REST-based AI inference
 
+## 📂 Project Structure
 
-📂 Project Structure
-
-
+```text
 ├── main.py                  # Main application code
 ├── Air.style                # UI styling file
 ├── README.md                # Project documentation
 └── output_images/           # Generated remodeled images
+
 
 
 

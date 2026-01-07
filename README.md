@@ -37,8 +37,3 @@ API Integration: REST-based AI inference
 ├── Air.style                # UI styling file
 ├── README.md                # Project documentation
 └── output_images/           # Generated remodeled images
-
-
-
-
-

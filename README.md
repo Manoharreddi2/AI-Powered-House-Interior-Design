@@ -41,33 +41,4 @@ API Integration: REST-based AI inference
 
 
 
-⚙️ Setup & Installation
-1️⃣ Clone the Repository
-git clone https://github.com/Manoharreddi2/Portfolio__.git
-cd Portfolio__
 
-2️⃣ Install Dependencies
-pip install replicate delphifmx
-
-3️⃣ Set Replicate API Token
-
-Create an API token from Replicate and set it as an environment variable.
-
-macOS / Linux
-
-export REPLICATE_API_TOKEN="your_api_token_here"
-
-
-Windows (PowerShell)
-
-setx REPLICATE_API_TOKEN "your_api_token_here"
-
-
-⚠️ Restart the terminal after setting the token.
-
-4️⃣ Run the Application
-python main.py
-
-Version Control: Git & GitHub
-
-IDE: Visual Studio Code
